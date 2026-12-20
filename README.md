@@ -1,3 +1,12 @@
+## Built by
+
+- Alan Sajith
+- Srisha Gouda
+
+RuleShift was jointly designed, developed and tested
+by both team members as equal contributors for
+Atlassian Codegeist 2026.
+
 # RuleShift
 
 **Find the decisions and tests that need another look when a Jira requirement changes.**
