@@ -1,3 +1,9 @@
+# RuleShift
+
+**Find the decisions and tests that need another look when a Jira requirement changes.**
+
+A team agrees to lower its API limit to 500 requests per minute. Later, the Jira ticket changes to 300. A linked frontend task still says 500. RuleShift surfaces both discrepancies in the issue panel and shows which requests would change outcome.
+
 ## Built by
 
 - Alan Sajith
@@ -6,12 +12,6 @@
 RuleShift was jointly designed, developed and tested
 by both team members as equal contributors for
 Atlassian Codegeist 2026.
-
-# RuleShift
-
-**Find the decisions and tests that need another look when a Jira requirement changes.**
-
-A team agrees to lower its API limit to 500 requests per minute. Later, the Jira ticket changes to 300. A linked frontend task still says 500. RuleShift surfaces both discrepancies in the issue panel and shows which requests would change outcome.
 
 ## Try the demo
 
